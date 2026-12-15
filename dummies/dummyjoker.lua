@@ -24,7 +24,7 @@ SMODS.Joker{
     attributes = { "passive", "asc", "x_axc", "exp_asc" },
     config = {
         extra = {
-            value = 5
+            value = 2.5
         },
         immutable = {
         },

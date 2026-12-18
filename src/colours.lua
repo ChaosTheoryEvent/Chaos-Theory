@@ -36,3 +36,13 @@ G.ARGS.LOC_COLOURS.chat_cgreen = ChaosTheory.C.CGREEN
 G.ARGS.LOC_COLOURS.chat_cpink = ChaosTheory.C.CPINK
 ChaosTheory.C.CHAOS_C = SMODS.Gradients["chat_chaos"]
 G.ARGS.LOC_COLOURS.chat_chao = ChaosTheory.C.CHAOS_C
+
+SMODS.current_mod.ui_config = {
+  colour = darken(G.C.BLACK, .2),
+  author_colour = ChaosTheory.C.CPINK,
+  bg_colour = adjust_alpha(G.C.BLACK, 0.90),
+  back_colour = ChaosTheory.C.CPINK,
+  tab_button_colour = ChaosTheory.C.CPINK,
+  collection_option_cycle_colour = ChaosTheory.C.CPINK,
+  outline_colour = lighten(ChaosTheory.C.CPINK, .2),
+}

@@ -55,8 +55,12 @@ function create_UIBox_HUD()
         {n=G.UIT.R, config={align = "cm", maxw = 1.35}, nodes={
           {n=G.UIT.T, config={text = localize('k_chaos'), minh = 0.33, scale = 0.85*scale, colour = SMODS.Gradients["chat_chaos"], shadow = true}},
         }},
-        {n=G.UIT.R, config={align = "cm", r = 0.1, minw = 1.5, colour = temp_col2, id = 'row_chaos_text'}, nodes={
-          {n=G.UIT.O, config={object = DynaText({string = {{ref_table = G.GAME, ref_value = 'chaos'}}, colours = {SMODS.Gradients["chat_chaos"]},shadow = true, scale = 2*scale}),id = 'chaos_UI_count'}},
+        {n=G.UIT.R, config={align = "cm", r = 0.1, minh = 0.75, minw = 1.5, colour = temp_col2, id = 'row_chaos_text'}, nodes={
+              {n=G.UIT.O, config={object = DynaText({string = {{ref_table = G.GAME, ref_value = 'chaos'}}, colours = {SMODS.Gradients["chat_chaos"]},shadow = true, scale = 1.5*scale}),id = 'chaos_UI_count'}},
+                  {n=G.UIT.T, config={text = " ", scale = 0.3*scale}},
+                  {n=G.UIT.T, config={text = "/", scale = 0.5*scale, colour = G.C.WHITE, shadow = true}},
+                  {n=G.UIT.T, config={text = " ", scale = 0.2*scale}},
+                  {n=G.UIT.T, config={ref_table = G.GAME, ref_value='max_chaos', scale = 0.7*scale, colour = G.C.WHITE, shadow = true}}
         }},
         }}
       }}

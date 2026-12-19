@@ -1,3 +1,5 @@
+local __space__ = "{s:0.3} "
+
 return {
     descriptions = {
         PotatoPatch = {
@@ -68,15 +70,18 @@ return {
             chat_chaos_desc = {
                 name = "Chaos",
                 text = {
-                    "The more {X:chat_chao,C:white}Chaos{} you have, the higher",
-                    "the chance a {C:chat_chao}Chaos Pack{} will {C:attention}spawn {}in the {C:attention}Shop{}",
-                    "by {C:attention}1%{} for each {X:chat_chao,C:white}Chaos{}. Every time the current",
-                    "maximum of {C:attention}#1#{} {X:chat_chao,C:white}Chaos {} is exceeded, set {X:chat_chao,C:white}Chaos {} to{C:attention} 0{},",
-                    "{C:attention}+100 {}max {X:chat_chao,C:white}Chaos {} and {C:attention}+1{} to max {C:chat_chao}Chaos Packs{}.",
-                    "{C:inactive}(Currently up to {}{C:attention}#2#{}{C:inactive} Chaos Packs.)",
-                    "{C:chat_chao}Chaos Packs {}don't replace other booster packs, and",
-                    "probabilities are evenly distributed across each possible",
-                    "{C:chat_chao}Chaos Pack {}that could spawn."
+                    "{X:chat_chao,C:white}Chaos{} = % chance of finding a",
+                    "a {C:chat_chao}Chaos Pack{} in the shop",
+                    --"The more {X:chat_chao,C:white}Chaos{} you have, the higher",
+                    --"the chance a {C:chat_chao}Chaos Pack{} will {C:attention}spawn {}in the {C:attention}Shop{}",
+                    --"by {C:attention}1%{} for each {X:chat_chao,C:white}Chaos{}.",
+                    "-----------------------------",
+                    "When max is exceeded, it resets",
+                    "to {C:attention}0{} and increases by {C:attention}+100",
+                    "-----------------------------",
+                    "{C:inactive,s:0.8}({C:chat_chao,s:0.8}Chaos Packs {C:inactive,s:0.8}don't replace other booster packs",
+                    "{C:inactive,s:0.8}and probabilities are evenly distributed across",
+                    "{C:inactive,s:0.8}each possible {C:chat_chao,s:0.8}Chaos Pack {C:inactive,s:0.8}that could spawn.)"
                 }
             },
             p_chat_chaos_mini = { 

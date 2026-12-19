@@ -37,8 +37,8 @@ function create_UIBox_HUD()
     local temp_col2 = G.C.DYN_UI.BOSS_DARK
     
     contents.buttons = {
-      {n=G.UIT.C, config={align = "cm", r=0.1, colour = G.C.CLEAR, shadow = true, id = 'button_area',padding=0.33}, nodes={
-        {n=G.UIT.R, config={id = 'run_info_button', align = "cm", minh = 1, minw = 1.5,padding = 0.05, r = 0.1, hover = true, colour = G.C.RED, button = "run_info", shadow = true}, nodes={
+      {n=G.UIT.C, config={align = "cm", r=0.1, colour = G.C.CLEAR, shadow = true, id = 'button_area',padding=0.2}, nodes={
+        {n=G.UIT.R, config={id = 'run_info_button', align = "cm", minh = 1.1, minw = 1.5,padding = 0.05, r = 0.1, hover = true, colour = G.C.RED, button = "run_info", shadow = true}, nodes={
         {n=G.UIT.R, config={align = "cm", padding = 0, maxw = 2}, nodes={
           {n=G.UIT.T, config={text = localize('b_run_info_1'), scale = 1.2*scale, colour = G.C.UI.TEXT_LIGHT, shadow = true}}
         }},
@@ -46,16 +46,16 @@ function create_UIBox_HUD()
           {n=G.UIT.T, config={text = localize('b_run_info_2'), scale = 1*scale, colour = G.C.UI.TEXT_LIGHT, shadow = true, focus_args = {button = G.F_GUIDE and 'guide' or 'back', orientation = 'bm'}, func = 'set_button_pip'}}
         }}
         }},
-        {n=G.UIT.R, config={align = "cm", minh = 1, minw = 2,padding = 0.05, r = 0.1, hover = true, colour = G.C.ORANGE, button = "options", shadow = true}, nodes={
+        {n=G.UIT.R, config={align = "cm", minh = 1.1, minw = 1.5,padding = 0.05, r = 0.1, hover = true, colour = G.C.ORANGE, button = "options", shadow = true}, nodes={
         {n=G.UIT.C, config={align = "cm", maxw = 1.4, focus_args = {button = 'start', orientation = 'bm'}, func = 'set_button_pip'}, nodes={
           {n=G.UIT.T, config={text = localize('b_options'), scale = scale, colour = G.C.UI.TEXT_LIGHT, shadow = true}}
         }},
         }},
-        {n=G.UIT.R, config={align = "cm", minh = 1, minw = 2,padding = 0.05, r = 0.1, hover = true, colour=G.C.DYN_UI.BOSS_MAIN,emboss=0.05,detailed_tooltip = { set = "Other", key = "chat_chaos_desc", vars = { G.GAME.max_chaos, G.GAME.chaos_slots } },}, nodes={
+        {n=G.UIT.R, config={align = "cm", minh = 1.15, minw = 1.5,padding = 0.05, r = 0.1, hover = true, colour=G.C.DYN_UI.BOSS_MAIN,emboss=0.05,detailed_tooltip = { set = "Other", key = "chat_chaos_desc", vars = { G.GAME.max_chaos, G.GAME.chaos_slots } },}, nodes={
         {n=G.UIT.R, config={align = "cm", maxw = 1.35}, nodes={
           {n=G.UIT.T, config={text = localize('k_chaos'), minh = 0.33, scale = 0.85*scale, colour = SMODS.Gradients["chat_chaos"], shadow = true}},
         }},
-        {n=G.UIT.R, config={align = "cm", r = 0.1, minw = 1.8, colour = temp_col2, id = 'row_chaos_text'}, nodes={
+        {n=G.UIT.R, config={align = "cm", r = 0.1, minw = 1.5, colour = temp_col2, id = 'row_chaos_text'}, nodes={
           {n=G.UIT.O, config={object = DynaText({string = {{ref_table = G.GAME, ref_value = 'chaos'}}, colours = {SMODS.Gradients["chat_chaos"]},shadow = true, scale = 2*scale}),id = 'chaos_UI_count'}},
         }},
         }}

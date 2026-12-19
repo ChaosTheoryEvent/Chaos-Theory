@@ -45,11 +45,13 @@ return {
             j_chat_phantissimo = {
                 name = {"Phantissimo"},
                 text = {
-                    {"Generates {C:white,X:chat_chao}+#1#{} Chaos when",
-                "a joker is {C:attention}sold"},
-                {"Gives {C:white,X:slib_emult}^Mult{} equal to",
-                "half your current {C:white,X:chat_chao}Chaos",
-            "{C:inactive}(Currently: {C:white,X:chat_chao}#2#{C:inactive})"}
+                {   "Generates {C:white,X:chat_chao}+#1#{} Chaos",
+                    "when a {C:attention}Joker{} is {C:attention}sold"
+                },
+
+                {   "Gives {C:white,X:slib_emult}^Mult{} equal to",
+                    "half your current {C:white,X:chat_chao}Chaos",
+                    "{C:inactive}(Currently: {C:white,X:slib_emult}^#2#{C:inactive} Mult)"}
                 }
             },
         },

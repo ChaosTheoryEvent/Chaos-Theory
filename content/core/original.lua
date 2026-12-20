@@ -410,11 +410,19 @@ SMODS.Joker{
         },
     },
     loc_vars = function(self, info_queue, card)
-        return {
-            vars = {
-                card.ability.immutable.chaos, G.GAME.chaos or 0
-            },
-        }
+        if G.GAME.chaos then
+            return {
+                vars = {
+                    card.ability.immutable.chaos, G.GAME.chaos/2 or 0
+                },
+            }
+        else
+            return {
+                vars = {
+                    card.ability.immutable.chaos, 0
+                },
+            }
+        end
     end,
     calculate = function(self, card, context)
         if context.selling_card and context.card.ability.set == "Joker" and context.card.config.center_key ~= "j_chat_phantissimo" then

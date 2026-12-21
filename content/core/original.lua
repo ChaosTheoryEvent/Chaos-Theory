@@ -115,7 +115,7 @@ SMODS.Rarity {
     key = "supreme",
     default_weight = 0,
     pools = { ["supreme"] = true },
-    badge_colour = ChaosTheory.C.CPINK,
+    badge_colour = ChaosTheory.C.CHAOS_C,
     get_weight = function(self, weight, object_type)
         return weight
     end,

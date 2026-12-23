@@ -1,5 +1,15 @@
 return {
     descriptions = {
+        Joker = {
+            j_chat_dummy_hacker = {
+                name = "Hacker",
+                text = {"After scoring {C:attention}#2#{} cards","with {C:blue}Blue{} Seals", "Create a {C:spectral}Spectral{} card","at the {C:attention}end of round","{C:inactive}(Currently: #1#/#2#)"}
+            },
+            j_chat_dummy_bacon_god = {
+                name = "Bacon God",
+                text = {"Creates a {C:attention}Food Joker{} if","non-{C:attention}Food{} Jokers are {C:attention}sold","{C:inactive}(Must have room)"}
+            },
+        },
         PotatoPatch = {
             PotatoPatchDev_NOPE = {
                 name = "NOPE",

@@ -131,7 +131,7 @@ SMODS.Joker{
         }
     end,
     calculate = function(self, card, context)
-        if context.selling_card and context.card.ability.set == "Joker" and not context.card:has_attribute("food") and not context.card.config.center.key == "j_joker" then
+        if context.selling_card and context.card.ability.set == "Joker" and not context.card:has_attribute("food") and context.card.config.center_key ~= "j_joker" then
             if G.jokers and #G.jokers.cards < G.jokers.config.card_limit then
                 SMODS.add_card{set = "Joker", attributes = { "food" }, area = G.jokers}
             end

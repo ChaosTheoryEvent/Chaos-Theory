@@ -82,7 +82,7 @@ SMODS.Joker{
         local eval = function(card) return card.ability.immutable.active == true end
         juice_card_until(card, eval, false)
         --Does not say needs room, so why should it? No reset splash.
-        if context.end_of_round and context.main_eval and (card.ability.immutable.req == card.ability.immutable.req_max) then
+        if (context.end_of_round and context.main_eval and (card.ability.immutable.req == card.ability.immutable.req_max)) and not context.game_over then
             card.ability.immutable.req = 0
             G.E_MANAGER:add_event(Event({
                 func = function()
@@ -131,7 +131,7 @@ SMODS.Joker{
         }
     end,
     calculate = function(self, card, context)
-        if context.selling_card and not context.card:has_attribute("food") then
+        if context.selling_card and context.card.ability.set == "Joker" and not context.card:has_attribute("food") and not context.card.config.center.key == "j_joker" then
             if G.jokers and #G.jokers.cards < G.jokers.config.card_limit then
                 SMODS.add_card{set = "Joker", attributes = { "food" }, area = G.jokers}
             end

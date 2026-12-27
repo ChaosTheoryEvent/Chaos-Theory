@@ -1,14 +1,6 @@
 return {
     descriptions = {
         Joker={
-            j_chat_piss = {
-                name = {"Piss Joker"},
-                text = {
-                    "{C:gold}+#1#{}, {C:white,X:gold}X#2#{}, and {C:gold,X:black}^#3#{}",
-                    "Ascension Power"
-                }
-            }
-        },
             j_chat_dummy_hacker = {
                 name = "Hacker",
                 text = {"After scoring {C:attention}#2#{} cards","with {C:blue}Blue{} Seals", "Create a {C:spectral}Spectral{} card","at the {C:attention}end of round","{C:inactive}(Currently: #1#/#2#)"}
@@ -17,6 +9,14 @@ return {
                 name = "Bacon God",
                 text = {"Creates a {C:attention}Food Joker{} if","non-{C:attention}Food{} Jokers are {C:attention}sold","{C:inactive}(Must have room)"}
             },
+            j_chat_piss = {
+                name = {"Piss Joker"},
+                text = {
+                    "{C:gold}+#1#{}, {C:white,X:gold}X#2#{}, and {C:gold,X:black}^#3#{}",
+                    "Ascension Power"
+                }
+            }
+        },
                 chat_imp = {
                     imp_chat_emmy = {
                         name = { "Endless Emmy" },

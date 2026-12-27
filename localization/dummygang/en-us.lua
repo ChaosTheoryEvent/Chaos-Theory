@@ -28,7 +28,7 @@ return {
                 name = "ONEACT",
                 text = {
                         { 
-                            "He's so cool"
+                            "He's so GAY"
                         }
                 },
             },

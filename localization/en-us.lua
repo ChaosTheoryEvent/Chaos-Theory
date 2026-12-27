@@ -3,7 +3,6 @@ local __space__ = "{s:0.3} "
 return {
     descriptions = {
         PotatoPatch = {
-            PotatoPatchTeam_basemod = { name = "Base Event Mod Developers"},
             PotatoPatchDev_proto_basedev = {
                 name = "The Proto System",
                 text = {

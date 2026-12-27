@@ -17,7 +17,6 @@ return {
                     }
         },
         PotatoPatch = {
-            TDG = { name =  "{C:chat_chao}The Dummy Gang" },
             PotatoPatchDev_OneAct = {
                 name = "ONEACT",
                 text = {

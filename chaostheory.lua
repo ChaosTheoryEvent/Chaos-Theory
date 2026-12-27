@@ -21,14 +21,14 @@ SMODS.Atlas{
 	}
 PotatoPatchUtils.load_files(ChaosTheory.mod.path .. '/src', bl)
 PotatoPatchUtils.load_files(ChaosTheory.mod.path .. '/content')
---PotatoPatchUtils.load_files(ChaosTheory.mod.path .. '/dummies')
+PotatoPatchUtils.load_files(ChaosTheory.mod.path .. '/dummies')
 
 for k,v in pairs(PotatoPatchUtils.Developers) do
 	if not v.team and v.mod_id == "chaostheory" then
 		ChaosTheory.SoloDevs[k] = v
 	end
 end
-
+--[[
 function ChaosTheory.create_credit_tab(mod, no_teams)
         local mod_devs = {}
         local i = 1
@@ -53,18 +53,7 @@ function ChaosTheory.create_credit_tab(mod, no_teams)
             }}
         }}
     end
-
-SMODS.current_mod.extra_tabs = function()
-	return{
-    	{tab_definition_function = function()
-        	return ChaosTheory.create_credit_tab(ChaosTheory.mod)
-        end,
-	    label = localize("k_chat_solo_creds")},
-    	{tab_definition_function = function()
-        	return PotatoPatchUtils.CREDITS.create_credit_tab(ChaosTheory.mod)
-        end,
-	    label = localize('ppu_credits_tab_label')},
-    } 
-end
+--]]
+SMODS.current_mod.extra_tabs = PotatoPatchUtils.CREDITS.register_page(ChaosTheory.mod, true)
 SMODS.handle_loc_file(ChaosTheory.mod.path)
 PotatoPatchUtils.LOC.init()

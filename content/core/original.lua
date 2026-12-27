@@ -1,9 +1,10 @@
+--[[
 PotatoPatchUtils.Team{
     name = "Base Mod Devs",
     loc = "PotatoPatchTeam_basemod",
     colour = G.ARGS.LOC_COLOURS.chat_chao
 }
-
+--]]
 SMODS.Atlas{
     key = "proto_base",
     px = 142,
@@ -22,7 +23,6 @@ SMODS.Gradient{
 G.ARGS.LOC_COLOURS.chat_j8 = HEX('E1540F')
 PotatoPatchUtils.Developer{
     name = "proto_basedev",
-    team = "Base Mod Devs",
     colour = G.ARGS.LOC_COLOURS.tarot,
     loc = true,
     atlas = "chat_proto_base",
@@ -54,7 +54,6 @@ SMODS.Atlas{
 
 PotatoPatchUtils.Developer{
     name = "FirstTry",
-    team = "Base Mod Devs",
     colour = ChaosTheory.C.CHAOS_C,
     loc = true,
     atlas = "chat_ftdev",
